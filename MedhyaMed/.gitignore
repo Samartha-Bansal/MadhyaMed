@@ -24,3 +24,6 @@ node_modules
 .env
 .vercel
 *.save
+.bash_history
+.python_history
+*.history
