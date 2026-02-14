@@ -1,0 +1,16 @@
+# Environment files
+.env
+*.env
+
+# Shell history
+.bash_history
+.python_history
+*.history
+
+# Node
+node_modules/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
